@@ -1,0 +1,12 @@
+
+
+{
+	  "name": "greater-number-app",
+	    "version": "1.0.0",
+	      "description": "Simple Node.js application to find the greatest of three numbers",
+	        "main": "app.js",
+		  "scripts": {
+			      "start": "node app.js"
+			        }
+}
+
